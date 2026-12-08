@@ -1,16 +1,19 @@
-## Hi there 👋
+### Stasiun Meteorologi Maritim Tenau - Kupang
+**Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)**
 
-<!--
-**Stamar-Tenau/Stamar-Tenau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Repositori resmi pengembangan sistem informasi cuaca maritim, monitoring *Automatic Weather Station* (AWS), peringatan dini gelombang, dan diseminasi informasi kelautan wilayah perairan Nusa Tenggara Timur.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Layanan & Sistem Informasi Utama
+- **Portal Informasi Maritim:** Prakiraan cuaca pelabuhan, wilayah perairan NTT, rute pelayaran, dan pasang surut.
+- **Peringatan Dini Maritim:** Monitoring tinggi gelombang signifikan, kecepatan angin laut, dan informasi gempabumi terkini.
+- **Sistem Monitoring AWS:** Akuisisi, analisis klimatologi bulanan, dan pencadangan data sensor cuaca otomatis stasiun.
+- **Display Informasi Maritim:** Layar diseminasi informasi cuaca operasional stasiun dan pelabuhan.
+
+---
+
+#### Kontak & Informasi Stasiun
+- **Alamat:** Jl. Adi Sucipto / Kawasan Pelabuhan Tenau, Alak, Kota Kupang, Nusa Tenggara Timur
+- **Portal Web:** [stamar-tenau.devbmkg.my.id](https://stamar-tenau.devbmkg.my.id)
+- **Email Dinas:** stamar.tenau@bmkg.go.id
