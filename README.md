@@ -14,6 +14,6 @@ Repositori resmi pengembangan sistem informasi cuaca maritim, monitoring *Automa
 ---
 
 #### Kontak & Informasi Stasiun
-- **Alamat:** Jl. Adi Sucipto / Kawasan Pelabuhan Tenau, Alak, Kota Kupang, Nusa Tenggara Timur
+- **Alamat:** Jl. M. Praja, Alak, Kota Kupang, Nusa Tenggara Timur
 - **Portal Web:** [stamar-tenau.devbmkg.my.id](https://stamar-tenau.devbmkg.my.id)
 - **Email Dinas:** stamar.tenau@bmkg.go.id
