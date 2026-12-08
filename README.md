@@ -15,5 +15,5 @@ Repositori resmi pengembangan sistem informasi cuaca maritim, monitoring *Automa
 
 #### Kontak & Informasi Stasiun
 - **Alamat:** Jl. M. Praja, Alak, Kota Kupang, Nusa Tenggara Timur
-- **Portal Web:** [stamar-tenau.devbmkg.my.id](https://stamar-tenau.devbmkg.my.id)
+- **Portal Web:** (https://stamar-tenau.bmkg.go.id/)
 - **Email Dinas:** stamar.tenau@bmkg.go.id
